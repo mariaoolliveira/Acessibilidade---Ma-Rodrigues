@@ -1,0 +1,123 @@
+/* Fonte personalizada */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+/* Definição das cores do tema */
+:root {
+    --rosa-claro: #F8D7DD;
+    --rosa-medio: #F8A5C2;
+    --rosa-escuro: #F25278;
+    --azul-escuro: #0c349e; /* Para contrastes */
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #F25278;
+}
+
+/* Estilo básico do body */
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    background-color: var(--rosa-claro); /* Fundo suave em tom claro de rosa */
+    color: var(--rosa-escuro); /* Texto em rosa escuro */
+    line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--rosa-claro);
+    padding: 1.5rem 0;
+}
+
+.nav-link {
+    color: var(--rosa-escuro);
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--rosa-medio); /* Cor de hover */
+}
+
+/* Botão de alternância (modo claro/escuro) */
+#botao-contraste {
+    background-color: var(--rosa-escuro);
+    border: none;
+    color: white;
+    border-radius: 50%;
+    padding: 0.5rem;
+    transition: background-color 0.3s ease;
+}
+
+#botao-contraste i {
+    font-size: 1.5rem;
+}
+
+#botao-contraste:hover {
+    background-color: var(--rosa-medio);
+}
+
+/* Modo de alto contraste (escuro) */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header {
+    background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste #botao-contraste {
+    background-color: var(--alto-contraste-link);
+}
+
+/* Seções */
+section {
+    margin: 5rem 0;
+}
+
+/* Formulário de Contato */
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario button {
+    background-color: var(--rosa-escuro);
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 1rem;
+    width: 100%;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--rosa-medio);
+}
+
+/* Estilo do footer */
+footer {
+    background-color: var(--rosa-escuro);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    font-style: italic;
+}
+
+footer i {
+    margin: 0 1rem;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+footer i:hover {
+    color: var(--rosa-medio);
+}
